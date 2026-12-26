@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+out/
+*.blend
+*.blend[0-9]*
+.venv/
